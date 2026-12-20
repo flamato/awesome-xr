@@ -71,7 +71,10 @@ If you have any further questions, you can find us in the community discord serv
 * [Playfab](https://playfab.com/) (backend platform for game commerce, analytics, player management, and more)
 * [Photon Engine](https://www.photonengine.com/) (backend platform for game communication, multiplayer, self-hosting, and more) 
 * [SteamWorks](https://partner.steamgames.com/) (backend platform for game economy, matchmaking, anti-cheat, and more)
+* [Newsletters](#newsletters)
 
+## Newsletters
+* [visionOS.fan](https://visionos.fan/) (independent weekly Apple Vision Pro & visionOS newsletter with 1,200+ subscribers covering updates, apps, open-source tools, and free community submissions)
 
 ## Performance Monitoring
 * [Oculus Remote Monitor](https://developer.oculus.com/documentation/mobilesdk/latest/concepts/mobile-remote-monitor/) (debugging tool for performance viewing and console logging on an Oculus mobile device)
